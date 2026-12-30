@@ -23,7 +23,7 @@ scikit-learn==1.9.1        # osmnx needs it for nearest_nodes on an unprojected 
 # Connectome
 numpy==2.5.3
 pandas==3.0.5
-pyarrow==25.0.1
+pyarrow==26.0.1
 
 # Config
 pydantic==2.13.5
